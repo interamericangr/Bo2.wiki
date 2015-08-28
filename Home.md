@@ -2,4 +2,4 @@ Bo2 is a Java development framework that targets to facilitate the development o
 
 Bo2 was created within [Interamerican](http://www.interamerican.gr/), Greece’s foremost insurance company, initially as an infrastructure layer for the applications developed internally. The framework development was driven by commonly accepted principles which become particularly important in the context of a large application that aims to support a complex and dynamically evolving business. 
 
-You can learn more about Bo2 by reading the [introductory presentation](wikistuff/Bo2-Introduction.pdf)
+You can learn more about Bo2 by reading the [introductory presentation](history.txt)
